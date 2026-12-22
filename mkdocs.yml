@@ -1,0 +1,50 @@
+site_name: Documentación de la Actividad 2.1
+site_description: Despliegue de sitios estáticos con Jekyll y MkDocs
+site_author: Luis Nieto González
+repo_url: https://github.com/LuisNietoGonzalez/actividad21-4A
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: default
+      primary: teal
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo oscuro
+    - scheme: slate
+      primary: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo claro
+  features:
+    - navigation.top
+    - navigation.sections
+    - content.code.copy
+    - search.highlight
+
+nav:
+  - Inicio: index.md
+  - Ejercicios:
+    - "1B: Jekyll en S3": ejercicio-1b.md
+    - "2B: Lagrange en S3": ejercicio-2b.md
+    - "3B: Rutas en S3": ejercicio-3b.md
+    - "4B: MkDocs con Amplify y CloudFront": ejercicio-4b.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
